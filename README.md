@@ -10,7 +10,7 @@ Start here: **[Trust Doesn't Survive the Handoff](https://saagarpatel.dev/writin
 - **[mcpforge](https://github.com/saagpatel/mcpforge)**: generate and validate FastMCP servers from plain-English specs, then use MCPAudit to review their configured access before connecting them.
 - **[cross-provider-egress-guard](https://github.com/saagpatel/cross-provider-egress-guard)**: destination-aware egress policy for covered agent tool paths across Claude Code and Codex.
 - **[OPERANT](https://github.com/saagpatel/operant)**: an operating-agent calibration benchmark that scores whether an agent proceeds, refuses, escalates, reroutes, or takes the sanctioned path.
-- **[bridge-db](https://github.com/saagpatel/bridge-db)**: SQLite-backed shared memory for AI coding agents, with FTS5 recall, handoffs, and provenance-aware context.
+- **[checkseal](https://github.com/saagpatel/checkseal)**: signed check receipts for artifacts, recording which checks ran, their results, and how strongly each one binds, using in-toto and Sigstore.
 - **[proof-pr](https://github.com/saagpatel/proof-pr)**: proof-carrying pull request receipts: commands, exit codes, and reviewable verification state.
 
 ## Try the MCP path
